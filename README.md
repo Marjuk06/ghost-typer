@@ -1,26 +1,26 @@
-# Ghost Typer 👻
+# Ghost Typer 
 
 **The ultimate VS Code extension for coding content creators.**
 
 Ghost Typer automatically writes your code for you, simulating realistic human typing behavior in your active editor. It is designed specifically for recording tutorials, demos, and coding videos without the stress of typing live or making mistakes on camera.
 
-## 🚀 Why use Ghost Typer?
+##  Why use Ghost Typer?
 
 * **Perfect Recordings:** Pre-write your code and let the ghost type it out error-free (or with planned errors!).
 * **Focus on Commentary:** Explain the concepts while the code appears on screen automatically.
 * **Cinematic B-Roll:** Create smooth, consistent coding shots for intros and promo videos.
 * **Clean Interface:** Automatically hides the sidebar so your viewers only see the code.
 
-## ✨ Features
+## Features
 
-* **🤖 Human Mode:** Simulates realistic character-by-character typing. It includes variable speed "jitter" and natural pauses when hitting new lines.
-* **⚡ Turbo Mode:** Rapidly types code in chunks. Perfect for skipping through boilerplate or long imports quickly.
-* **❌ Human Typos:** Optionally enables realistic mistakes. The ghost will occasionally hit a wrong key, pause (realizing the mistake), backspace, and correct it.
-* **⏱️ Start Delay:** Set a countdown (e.g., 5 seconds) before typing begins. This gives you time to hide your mouse cursor or clear notifications before the "action" starts.
-* **🙈 Auto-Close Sidebar:** Automatically closes the extension sidebar when you click Start, leaving your full screen focused on the code editor.
+* **Human Mode:** Simulates realistic character-by-character typing. It includes variable speed "jitter" and natural pauses when hitting new lines.
+* **Turbo Mode:** Rapidly types code in chunks. Perfect for skipping through boilerplate or long imports quickly.
+* **Human Typos:** Optionally enables realistic mistakes. The ghost will occasionally hit a wrong key, pause (realizing the mistake), backspace, and correct it.
+* **Start Delay:** Set a countdown (e.g., 5 seconds) before typing begins. This gives you time to hide your mouse cursor or clear notifications before the "action" starts.
+* **Auto-Close Sidebar:** Automatically closes the extension sidebar when you click Start, leaving your full screen focused on the code editor.
 * **⏯️ Full Control:** Pause, Resume, or Stop the typing at any time if you need to break your flow or explain a specific line.
 
-## 📦 Installation
+## Installation
 
 Since this is a custom extension, install it using the `.vsix` file:
 
@@ -30,10 +30,10 @@ Since this is a custom extension, install it using the `.vsix` file:
 4.  Click the **...** (More Actions) menu at the top-right of the sidebar.
 5.  Select **Install from VSIX...** and choose the file.
 
-## 🎮 How to Use
+##  How to Use
 
 1.  Open the file where you want the code to appear.
-2.  Click the **Ghost Typer 👻** icon in the sidebar.
+2.  Click the **Ghost Typer** icon in the sidebar.
 3.  **Paste** your finished code into the text area.
 4.  **Configure** your settings:
     * **Mode:** Choose **Human** (realistic) or **Turbo** (fast).
@@ -53,11 +53,11 @@ Since this is a custom extension, install it using the `.vsix` file:
 | **Resume** | Continues typing from where it left off. |
 | **Stop** | Completely stops the typing and resets the engine. |
 
-## 🤝 Contributing
+##  Contributing
 
 Feel free to fork this repository and submit Pull Requests if you want to add features like sound effects or syntax highlighting support!
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
