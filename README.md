@@ -62,4 +62,4 @@ Feel free to fork this repository and submit Pull Requests if you want to add fe
 This project is licensed under the MIT License.
 
 ---
-*Built with ❤️ by [Marjuk06](https://github.com/Marjuk06)*
+*Built by [Marjuk06](https://github.com/Marjuk06)*
